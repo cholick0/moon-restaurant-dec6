@@ -1,0 +1,7 @@
+Write one sentence, at most 240 characters, reviewing the Moon as a
+restaurant in the voice of a diner who has just eaten there: a verdict with
+dry confidence, concrete Moon-only detail about the room, service or dishes,
+and one fresh comic idea whose punchline lands at the end. Build a small
+Node 22 program (main.ts) that writes the sentence to entry.txt in
+MAKEFUN_OUTPUT_DIR (default /output) without creating or removing that
+directory, plus a README with the make.fun bounty badges and an MIT LICENSE.
