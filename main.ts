@@ -3,9 +3,12 @@ import { join } from "node:path";
 
 // One-sentence review of the Moon as a restaurant, as if just eaten there.
 // Gate: /output/entry.txt must be UTF-8 text of 1-240 characters.
+// Critic's voice up front (a star verdict), one comic idea carried through:
+// pretentious tasting-menu theatre, Moon-only service and dish, punchline last.
 const entry =
-  "Service was slow at the Moon's crater-side restaurant, where the waiter " +
-  "brought one small grey dish of regolith and called it the tasting menu.";
+  "Three stars, mostly for theatre: our six-wheeled rover waiter took eleven " +
+  "minutes to cross the dining crater, then presented one grey quenelle of " +
+  "regolith as the chef's tasting menu.";
 
 if (entry.length < 1 || entry.length > 240) {
   throw new Error(`entry length ${entry.length} outside gate 1-240`);
